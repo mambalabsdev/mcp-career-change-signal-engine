@@ -1,0 +1,25 @@
+{
+  "name": "mcp-career-change-signal-engine",
+  "version": "1.0.2",
+  "description": "MCP server for Career Change Signal Engine. Career Change Signal Engine reads the people on your watch list and returns only what changed since you last checked: who left, who landed where, who replaced them, and who started after a role closed. Every row",
+  "mcpServers": {
+    "mcp-career-change-signal-engine": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@mambalabsdev/mcp-career-change-signal-engine"
+      ],
+      "env": {
+        "APIFY_TOKEN": "${APIFY_TOKEN}"
+      }
+    }
+  },
+  "settings": [
+    {
+      "name": "APIFY_TOKEN",
+      "description": "Apify API token from https://console.apify.com/account/integrations",
+      "envVar": "APIFY_TOKEN",
+      "sensitive": true
+    }
+  ]
+}
