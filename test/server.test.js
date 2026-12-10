@@ -107,7 +107,7 @@ test("package identity matches the locked naming convention", () => {
   const mcp = JSON.parse(readFileSync(join(repo, ".mcp.json"), "utf8"));
   const key = Object.keys(mcp.mcpServers);
   assert.deepEqual(key, ["mamba-career-change-signal-engine"]);
-  assert.deepEqual(mcp.mcpServers[key[0]].args, ["-y", pkg.name]);
+  assert.deepEqual(mcp.mcpServers[key[0]].args, ["-y", `${pkg.name}@${pkg.version}`]);
   assert.equal(pkg.name, "@mambalabsdev/mcp-career-change-signal-engine");
   assert.equal(pkg.mcpName, "com.mambabuilt/mcp-career-change-signal-engine");
 });
