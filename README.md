@@ -6,6 +6,8 @@
 
 An MCP server for the Mamba Labs Career Change Signal Engine actor on Apify. Career Change Signal Engine reads the people on your watch list and returns only what changed since you last checked: who left, who landed where, who replaced them, and who started after a role closed. Every row says how the person was matched, which source answered, and how old that source is.
 
+![Career Change Signal Engine output sample](docs/screenshots/career-change-signal-engine.png)
+
 ## What's Inside
 
 - [What it does](#what-it-does)
